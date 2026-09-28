@@ -131,7 +131,25 @@ def save_message_to_supabase(
 
 @app.get("/health")
 def health_check():
-    return {"status": "Healthy"}
+    if supabase is None:
+        return {
+            "status": "unhealthy",
+            "database": "not_configured"
+        }
+
+    try:
+        supabase.table("messages").select("*").limit(1).execute()
+
+        return {
+            "status": "healthy",
+            "database": "connected"
+        }
+
+    except Exception as e:
+        return {
+            "status": "unhealthy",
+            "database": "disconnected"
+        }
 
 @app.get("/api/health")
 def health():
