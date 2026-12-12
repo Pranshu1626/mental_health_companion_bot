@@ -1,7 +1,7 @@
 # MindMate — Mental Health Companion Chatbot
 
 MindMate is a FastAPI-based, AI-powered mental health companion chatbot that detects emotion from user messages with a local model and generates short, empathetic replies using a connected LLM. It is intended as a learning/prototype system and not a replacement for professional care.
-
+> ⚠️THE CHATBOT SERVICES ARE SUSPENDED TEMPORARY 
 > ⚠️ Important Disclaimer  
 > This project provides supportive conversational responses for educational and prototyping purposes only. It is **not** medical advice, **not** a diagnostic tool, and **not** a substitute for licensed mental health care. If someone is in immediate danger, contact local emergency services.
 
